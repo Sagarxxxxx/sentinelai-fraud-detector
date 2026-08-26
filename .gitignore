@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/*.csv
+data/*.json
+data/*.pkl
+data/*.jsonl
+!data/.gitkeep
